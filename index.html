@@ -26,6 +26,7 @@ header{position:relative;background:linear-gradient(115deg,#8f3df2 0,#5a63f0 38%
 nav{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:4px 22px;padding:14px max(5vw,20px);background:#1c0f56}
 nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
 nav a:hover{text-decoration:underline}
+nav .lang{margin-left:auto;color:var(--gold)}
 .hero{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(28px,4vw,56px) max(5vw,20px) clamp(150px,17vw,230px);max-width:1320px;margin:auto}
 .hero img{width:min(100%,540px);margin:auto;border-radius:50%;filter:drop-shadow(0 22px 34px rgba(28,15,86,.5))}
 .hero .say{background:var(--night);padding:clamp(22px,3vw,38px);border-radius:14px}
@@ -92,12 +93,12 @@ footer p{max-width:86ch}
  .track{grid-template-columns:minmax(0,1fr)}
  .track div:first-child{border-radius:12px 12px 0 0;padding-block:34px}.track div:last-child{border-radius:0 0 12px 12px}
  .ph article{grid-template-columns:minmax(0,1fr)}.ph svg{max-width:230px;margin-bottom:0}
- nav{gap:0 18px}
+ nav{gap:0 18px}nav .lang{margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header>
-<nav aria-label="Page"><a href="#burn">The burn</a><a href="#year">One-year rule</a><a href="#split">Who gets what</a><a href="#phases">Three phases</a><a href="#buy">How to buy</a><a href="#risk">Risks</a></nav>
+<nav aria-label="Page"><a href="#burn">The burn</a><a href="#year">One-year rule</a><a href="#split">Who gets what</a><a href="#phases">Three phases</a><a href="#buy">How to buy</a><a href="#risk">Risks</a><a class="lang" href="ru/" lang="ru" hreflang="ru">Русский</a></nav>
 <div class="hero">
  <div class="say"><h1>Last Temple</h1><p class="slogan">All fall, one stands</p>
  <p>One billion coins on BNB Chain. Every buy, sell and transfer burns 0.5%. When a single coin is left, burning stops forever and that coin stays.</p>
